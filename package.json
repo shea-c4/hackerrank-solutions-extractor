@@ -6,11 +6,11 @@
   "bin": "main.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build" : "node build.js"
+    "build": "node build.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/chandrakishorSingh/hackerrank-solutions-extractor.git"
+    "url": "git+https://github.com/shea-c4/hackerrank-solutions-extractor.git"
   },
   "keywords": [
     "hackerrank",
@@ -19,13 +19,16 @@
     "tool"
   ],
   "author": "chandrakishor singh",
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
-    "url": "https://github.com/chandrakishorSingh/hackerrank-solutions-extractor/issues"
+    "url": "https://github.com/shea-c4/hackerrank-solutions-extractor/issues"
   },
-  "homepage": "https://github.com/chandrakishorSingh/hackerrank-solutions-extractor#readme",
+  "homepage": "https://github.com/shea-c4/hackerrank-solutions-extractor#readme",
   "dependencies": {
     "chalk": "^4.1.0",
     "node-gzip": "^1.1.2"
+  },
+  "volta": {
+    "node": "20.20.2"
   }
 }

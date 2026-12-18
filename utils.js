@@ -9,6 +9,7 @@ const fileExtensionMap = new Map([
     ['c', { extension: 'c', languageName: 'C' }],
     ['cpp', { extension: 'cpp', languageName: 'C++' }],
     ['cpp14', { extension: 'cpp', languageName: 'C++ 14' }],
+    ['csharp', { extension: 'cs', languageName: 'C#' }],
     ['javascript', { extension: 'js', languageName: 'JavaScript' }],
     ['python3', { extension: 'py', languageName: 'Python 3' }],
     ['python', { extension: 'py', languageName: 'Python 2' }],
