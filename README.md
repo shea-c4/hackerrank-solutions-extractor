@@ -49,12 +49,13 @@ By default, this tool extracts only those submissions that have obtained 100%. Y
 # Supported Languages
 This tool can extract submissions written in following languages. However, you can add other languages easily. See [configuration.](https://github.com/shea-c4/hackerrank-solutions-extractor#configuration)
 
-- C
-- C++/C++14
-- JavaScript
-- Python 3.x/2.x
-- JAVA
-- Haskell
-- Bash
-- MySQL
-- Text(There are some multiple choice questions in HackeRank which stores the results in text files.)
+- [C#/CSharp](https://learn.microsoft.com/dotnet/csharp/)
+- [C](https://www.open-std.org/jtc1/sc22/wg14/)
+- [C++/C++14](https://isocpp.org/)
+- [JavaScript](https://tc39.es/)
+- [Python 3.x/2.x](https://www.python.org/)
+- [JAVA](https://dev.java/)
+- [Haskell](https://www.haskell.org/)
+- [Bash](https://www.gnu.org/software/bash/)
+- [MySQL](https://www.mysql.com/)
+- [Text (There are some multiple choice questions in HackeRank which stores the results in text files.)](https://www.hackerrank.com/frequently-asked-questions)
